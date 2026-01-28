@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="BlazorApp1/BlazorApp1.csproj" />
+  <Project Path="ToolsLibrary/ToolsLibrary.csproj" Id="b9ea774e-89b0-4c75-b648-838e5db1a06c" />
 </Solution>
